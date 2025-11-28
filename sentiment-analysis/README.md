@@ -109,7 +109,7 @@ Defined in:
 bash
 Copy code
 src/preprocessing.py
-🛠 Technologies Used
+Technologies Used
 TensorFlow / Keras
 
 Transformers (HuggingFace)
