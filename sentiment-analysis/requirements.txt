@@ -1,0 +1,15 @@
+tensorflow==2.15.0
+keras==2.15.0
+
+transformers==4.39.3
+torch==2.2.2
+
+pandas==2.2.1
+numpy==1.26.4
+
+beautifulsoup4==4.12.3
+contractions==0.1.73
+
+nltk==3.8.1
+
+scikit-learn==1.4.1
