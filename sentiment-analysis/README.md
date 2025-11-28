@@ -20,35 +20,8 @@ It includes preprocessing, training scripts, a prediction module, and a **CLI to
 
 ---
 
-## 📁 Project Structure
 
-sentiment-analysis/
-│
-├── predict.py
-├── README.md
-├── requirements.txt
-│
-├── src/
-│ ├── preprocessing.py
-│ ├── train_lstm.py
-│ ├── predict_lstm.py
-│ └── transformer_inference.py
-│
-├── models/
-│ ├── model.h5
-│ ├── tokenizer.pkl
-│ └── review_col.pkl ← (optional) preprocessed reviews used to speed up preprocessing
-│
-├── data/
-│ └── README.md
-│
-└── notebooks/
- └── NlpforGIthub.ipynb
-
-
----
-
-## 📦 Installation
+##  Installation
 
 Create a virtual environment (recommended):
 
@@ -61,7 +34,7 @@ Install dependencies:
 bash
 Copy code
 pip install -r requirements.txt
-📥 Dataset
+Dataset
 The dataset is not included due to size limits (63 MB).
 
 Download the IMDB dataset from:
@@ -77,7 +50,7 @@ inside the data/ folder.
 
 More details inside data/README.md.
 
-🧠 Training the LSTM Model
+Training the LSTM Model
 Run the training script:
 
 bash
@@ -95,19 +68,19 @@ models/model.h5
 
 models/tokenizer.pkl
 
-🚀 Command-Line Usage (CLI)
+Command-Line Usage (CLI)
 You can run sentiment analysis from the terminal using:
 
-🔹 1) LSTM Model (default)
+1) LSTM Model (default)
 bash
 Copy code
 python predict.py "This movie was amazing!"
 
-🔹 2) Transformer Model
+2) Transformer Model
 bash
 Copy code
 python predict.py "This movie was amazing!" --model transformer
-🧪 Example Output
+Example Output
 LSTM:
 markdown
 Copy code
@@ -122,7 +95,7 @@ Copy code
 -----------------------------------------
 Sentiment: POSITIVE
 Confidence: 0.9991
-🧩 Preprocessing Steps
+Preprocessing Steps
 ✔ Lowercasing
 ✔ HTML removal
 ✔ Contraction expansion
@@ -151,7 +124,7 @@ Scikit-learn
 
 Pandas / NumPy
 
-📜 License
+License
 This project is open-source and free to use for learning and research.
 
 👨‍💻 Author
